@@ -1,0 +1,20 @@
+# Java build files
+target/
+*.class
+*.jar
+
+# Go build files
+sms-store/bin/
+
+# IntelliJ files
+.idea/
+*.iml
+
+# VS Code files
+.vscode/
+
+# Environment files
+.env
+
+# Maven wrapper jar
+.mvn/wrapper/maven-wrapper.jar
